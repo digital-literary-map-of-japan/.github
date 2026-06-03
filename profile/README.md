@@ -8,7 +8,7 @@
   *Mapping the utamakura (歌枕) and meisho (名所) of Japanese classical literature.*
 
   [![Web App](https://img.shields.io/badge/Web_App-literarymaps.nijl.ac.jp-9a0000?style=flat-square)](https://literarymaps.nijl.ac.jp)
-  [![User Guide](https://img.shields.io/badge/User_Guide-digital--literary--maps.github.io-2c3e50?style=flat-square)](https://digital-literary-maps.github.io)
+  [![User Guide](https://img.shields.io/badge/User_Guide-userguide-2c3e50?style=flat-square)](https://digital-literary-map-of-japan.github.io/userguide/)
 </div>
 
 ---
