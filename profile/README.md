@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./profile/logo.png" alt="Digital Literary Map of Japan" width="160" />
+  <img src="./logo.png" alt="Digital Literary Map of Japan" width="160" />
 
   # Digital Literary Map of Japan (DLM)
 
